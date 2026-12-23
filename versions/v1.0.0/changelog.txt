@@ -1,1 +1,3 @@
-Initial release
+# Minecraft Homecoming v1.0.0
+
+It's finally out! PLEASE let me know if you come across any bugs or broken recipes or something
