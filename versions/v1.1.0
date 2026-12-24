@@ -1,0 +1,30 @@
+# Release v1.1.0
+
+This update fixes some of the bugs you guys found and adds some new mods too. Now you can take photos of cool stuff you find, send letters to each other via pigeon mail, strike deals with the ever-so-iconic Goblin Traders®, decorate for the holidays with some festive wreaths, and more!
+
+v1.1.0 also brings back several missing features like shader support and dynamic lighting when torches are held.
+
+### Mod Changes
+
+- 🟢 Added [Carry Me](https://modrinth.com/mod/carry-me) (by Rok)
+- 🟢 Added [Envelope](https://modrinth.com/mod/envelope) (by mortuusars)
+- 🟢 Added [Goblin Traders](https://www.curseforge.com/minecraft/mc-mods/goblin-traders) (by MrCrayfish)
+- 🟢 Added [[EMF] Entity Model Features](https://modrinth.com/mod/entity-model-features) (by Traben)
+- 🟢 Added [[ETF] Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures) (by Traben)
+- 🟢 Added [Exposure](https://modrinth.com/mod/exposure) (by mortuusars)
+- 🟢 Added [Exposure: Polaroid](https://modrinth.com/mod/exposure-polaroid) (by mortuusars)
+- 🟢 Added [Iris Shaders](https://modrinth.com/mod/iris) (by coderbot)
+- 🟢 Added [Sodium Dynamic Lights](https://modrinth.com/mod/sodium-dynamic-lights) (by ol1v3)
+- 🟢 Added [Windswept](https://modrinth.com/mod/windswept) (by roselotsofunderscores)
+- 🟢 Added [Windswept Delights](https://modrinth.com/mod/windswept-delights) (by roselotsofunderscores)
+- 🔴 Removed [Sleep Tight](https://modrinth.com/mod/sleep-tight) (by MehVahdJukaar)
+
+### Updates
+
+- Removed Creature Nets due to confusion
+- Bugs Aplenty's Copper Net is now called the "Bug Catching Net" to differentiate it from other types of nets
+
+### Fixes
+
+- Fixed doors not being craftable
+- Tanuki Decor's beds shouldn't crash the game anymore, but this will need more testing. I removed Sleep Tight for now to see if it had caused a conflict
