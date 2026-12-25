@@ -1,0 +1,20 @@
+# Release v1.0.1
+
+This is a tiny update that brings back several missing features like shader support and dynamic lighting when torches are held.
+
+### Mod Changes
+
+- 🟢 Added [Carry Me](https://modrinth.com/mod/carry-me) (by Rok)
+- 🟢 Added [Iris Shaders](https://modrinth.com/mod/iris) (by coderbot)
+- 🟢 Added [Sodium Dynamic Lights](https://modrinth.com/mod/sodium-dynamic-lights) (by ol1v3)
+- 🔴 Removed [Sleep Tight](https://modrinth.com/mod/sleep-tight) (by MehVahdJukaar)
+
+### Updates
+
+- Removed Creature Nets due to confusion
+- Bugs Aplenty's Copper Net is now called the "Bug Catching Net" to differentiate it from other types of nets
+
+### Fixes
+
+- Fixed doors not being craftable
+- Tanuki Decor's beds shouldn't crash the game anymore, but this will need more testing. I removed Sleep Tight for now to see if it had caused a conflict
